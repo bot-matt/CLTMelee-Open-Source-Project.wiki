@@ -1,1 +1,1 @@
-test footer
+Contact Bot_Matt, Badmouth, Slatty, Space, or Devyn for more information
