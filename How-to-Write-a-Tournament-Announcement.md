@@ -1,6 +1,6 @@
 All of this info will need to be in the announcement! 
--Name of the tournament/iteration
--Date of the event
+* Name of the tournament/iteration
+- Date of the event
 -Day of the week it is
 -Location of the event
 -Time the venue opens
